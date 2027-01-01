@@ -1,0 +1,1710 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>민규의 공익 생활기 – 2027~2028 장기 마스터 플래너</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard', '"Noto Sans KR"', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .task-check:checked + .custom-checkbox {
+      background-color: #4f46e5;
+      border-color: #4f46e5;
+    }
+    .task-check:checked + .custom-checkbox svg {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .safe-pb {
+      padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 5.75rem);
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 9999px;
+      background: #4f46e5;
+      cursor: pointer;
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 16px;
+      height: 16px;
+      border-radius: 9999px;
+      background: #4f46e5;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen antialiased transition-colors duration-200">
+  <div class="max-w-7xl mx-auto md:flex md:min-h-screen">
+    <!-- 데스크톱 좌측 사이드바 (240px, 7개 탭) -->
+    <aside class="hidden md:flex md:flex-col md:w-60 md:shrink-0 md:border-r md:border-slate-200 dark:md:border-slate-800 md:bg-white dark:md:bg-slate-900 md:p-5 md:sticky md:top-0 md:h-screen">
+      <div class="flex items-center gap-2.5 mb-8">
+        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-extrabold text-base shadow-sm shrink-0">민</div>
+        <div class="min-w-0">
+          <div class="font-extrabold text-sm leading-tight truncate">민규의 공익 생활기</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">2027~2028 마스터 플래너</div>
+        </div>
+      </div>
+
+      <nav class="space-y-1 flex-1 overflow-y-auto no-scrollbar">
+        <button data-tab="dashboard" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          대시보드
+        </button>
+        <button data-tab="planner" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          플래너
+        </button>
+        <button data-tab="roadmap" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+          마스터 로드맵
+        </button>
+        <button data-tab="certs" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+          자격증·어학
+        </button>
+        <button data-tab="majors" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          전공
+        </button>
+        <button data-tab="papers" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg>
+          논문
+        </button>
+        <button data-tab="stats" class="nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          통계
+        </button>
+      </nav>
+
+      <div class="pt-4 border-t border-slate-200 dark:border-slate-800">
+        <button id="themeToggleDesktop" type="button" class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-medium bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+          <span class="flex items-center gap-2">
+            <span class="theme-icon">🌙</span>
+            <span class="theme-label">다크 모드</span>
+          </span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- 메인 콘텐츠 영역 -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- 모바일 상단 헤더 -->
+      <header class="md:hidden sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-slate-200 dark:border-slate-800 px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-extrabold text-sm shrink-0">민</div>
+          <div class="min-w-0">
+            <div class="font-bold text-sm leading-tight truncate">민규의 공익 생활기</div>
+            <div class="text-[10px] text-slate-500 dark:text-slate-400 truncate">2027~2028 장기 마스터 플래너</div>
+          </div>
+        </div>
+        <button id="themeToggleMobile" type="button" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-sm shrink-0" aria-label="테마 전환">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </header>
+
+      <main class="flex-1 p-4 md:p-7 safe-pb md:pb-10">
+        <!-- ===================== TAB 1: 대시보드 ===================== -->
+        <section id="tab-dashboard" class="tab-panel hidden space-y-5">
+          <div>
+            <h1 class="text-2xl font-extrabold tracking-tight">대시보드</h1>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">핵심 D-Day, 사회복무요원 복무율, 오늘의 근무와 장기 목표 진행률을 한눈에 확인하세요.</p>
+          </div>
+
+          <!-- D-Day 카드 3개 + 오늘의 근무 -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm">
+              <div class="text-xs font-semibold text-indigo-600 dark:text-indigo-400">ADsP 시험</div>
+              <div class="text-2xl font-extrabold mt-1" id="dday-adsp">D-56</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">2027-02-27 (토)</div>
+            </div>
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm">
+              <div class="text-xs font-semibold text-sky-600 dark:text-sky-400">SQLD 시험</div>
+              <div class="text-2xl font-extrabold mt-1" id="dday-sqld">D-70</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">2027-03-13 (토)</div>
+            </div>
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm">
+              <div class="text-xs font-semibold text-emerald-600 dark:text-emerald-400">전역 (소집해제)</div>
+              <div class="text-2xl font-extrabold mt-1" id="dday-discharge">D-552</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">2028-07-07 (금)</div>
+            </div>
+            <div class="bg-gradient-to-br from-indigo-600 to-blue-600 text-white rounded-2xl p-4 shadow-sm">
+              <div class="text-xs font-semibold text-indigo-100">오늘의 근무 (4교대)</div>
+              <div class="text-2xl font-extrabold mt-1" id="dash-today-shift">휴무</div>
+              <div class="text-xs text-indigo-100 mt-1" id="dash-today-date">2027-01-02 (토)</div>
+            </div>
+          </div>
+
+          <!-- 사회복무요원(공익) 복무율 카드 -->
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <div>
+                <div class="flex items-center gap-2">
+                  <h2 class="font-bold text-base">사회복무요원(공익) 복무율</h2>
+                  <span id="svc-rank-badge" class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300">일병</span>
+                </div>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">복무 기간: 2026-10-08 ~ 2028-07-07 (총 638일 기준)</p>
+              </div>
+              <div class="text-right sm:text-right">
+                <div class="text-2xl font-extrabold text-indigo-600 dark:text-indigo-400" id="svc-overall-pct">0.0%</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400" id="svc-days-info">복무 0일 / 남은 638일</div>
+              </div>
+            </div>
+
+            <div class="w-full h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+              <div id="svc-overall-bar" class="h-full bg-gradient-to-r from-indigo-600 via-sky-500 to-emerald-500 rounded-full transition-all duration-500" style="width:0%"></div>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-1" id="svc-milestones"></div>
+          </div>
+
+          <!-- 요약 진행률 카드 -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                <span class="text-slate-600 dark:text-slate-300" id="dash-cur-week-label">현재 선택 주차 진행률</span>
+                <span class="text-indigo-600 dark:text-indigo-400" id="dash-cur-week-pct">0%</span>
+              </div>
+              <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="dash-cur-week-bar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width:0%"></div>
+              </div>
+            </div>
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                <span class="text-slate-600 dark:text-slate-300">전체 마스터 로드맵 달성률</span>
+                <span class="text-emerald-600 dark:text-emerald-400" id="dash-roadmap-pct">0%</span>
+              </div>
+              <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="dash-roadmap-bar" class="h-full bg-emerald-500 rounded-full transition-all duration-300" style="width:0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase별 & 현재 주차 카테고리별 -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+              <div class="flex items-center justify-between mb-4">
+                <h2 class="font-bold text-base">Phase 1~4 진행률</h2>
+                <span class="text-xs font-bold text-slate-500 dark:text-slate-400" id="dash-phase-summary">0%</span>
+              </div>
+              <div id="dash-phase-bars" class="space-y-3.5"></div>
+            </div>
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+              <div class="flex items-center justify-between mb-4">
+                <h2 class="font-bold text-base" id="dash-cat-title">1주차 카테고리별 달성률</h2>
+                <span class="text-xs font-bold text-slate-500 dark:text-slate-400" id="dash-cat-summary">0%</span>
+              </div>
+              <div id="dash-category-bars" class="space-y-3.5"></div>
+            </div>
+          </div>
+
+          <!-- 빠른 이동 링크 -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <button type="button" onclick="switchTab('planner')" class="text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 rounded-2xl p-4 shadow-sm transition-colors">
+              <div class="font-bold text-sm">플래너 바로가기 →</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">1주차~87주차 주간 체크리스트</div>
+            </button>
+            <button type="button" onclick="switchTab('majors')" class="text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 rounded-2xl p-4 shadow-sm transition-colors">
+              <div class="font-bold text-sm">전공 트래커 보기 →</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">재료구조물성·재료전자기물성 등 7과목</div>
+            </button>
+            <button type="button" onclick="switchTab('papers')" class="text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 rounded-2xl p-4 shadow-sm transition-colors">
+              <div class="font-bold text-sm">논문 로그북 보기 →</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">일요일 Research Day 기록 관리</div>
+            </button>
+          </div>
+        </section>
+
+        <!-- ===================== TAB 2: 플래너 ===================== -->
+        <section id="tab-planner" class="tab-panel space-y-4">
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5 sm:p-4 shadow-sm">
+            <div class="flex flex-wrap items-center gap-2">
+              <button id="prevWeekBtn" type="button" class="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-sm font-bold disabled:opacity-40" aria-label="이전 주">◀</button>
+              <select id="weekSelector" class="flex-1 min-w-[200px] px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-semibold"></select>
+              <button id="nextWeekBtn" type="button" class="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-sm font-bold disabled:opacity-40" aria-label="다음 주">▶</button>
+              <button id="goThisWeekBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-500/25 transition-colors">
+                1주차로
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+              <div>
+                <div id="plannerPhaseBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 text-xs font-bold mb-2">
+                  Phase 1
+                </div>
+                <h1 id="plannerTitle" class="text-xl sm:text-2xl font-extrabold tracking-tight">1주차 (2027.01.02 ~ 01.10) 플래너</h1>
+                <p id="plannerSubtitle" class="text-xs text-slate-500 dark:text-slate-400 mt-1">ADsP & SQLD 동시 공략 · Python 기초 · 일요일 Research Day</p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0 flex-wrap">
+                <button id="toggleHideCompleted" type="button" class="px-3 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                  완료 항목 숨기기
+                </button>
+                <button id="resetProgressBtn" type="button" class="px-3 py-2 rounded-xl text-xs font-semibold border border-rose-200 dark:border-rose-900/50 text-rose-600 dark:text-rose-400 bg-rose-50/70 dark:bg-rose-950/40 hover:bg-rose-100 dark:hover:bg-rose-900/40 transition-colors">
+                  이번 주 초기화
+                </button>
+                <button id="openAddModalBtn" type="button" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition-colors">
+                  + 일정 추가
+                </button>
+              </div>
+            </div>
+            <div class="mt-4">
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                <span class="text-slate-600 dark:text-slate-300" id="overallProgressLabel">1주차 진행률</span>
+                <span class="text-indigo-600 dark:text-indigo-400" id="overallProgressText">0% (0 / 28)</span>
+              </div>
+              <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="overallProgressBar" class="h-full bg-gradient-to-r from-indigo-600 to-blue-500 rounded-full transition-all duration-300" style="width: 0%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1 -mx-1 px-1" id="dayFilterBar"></div>
+          <div id="plannerList" class="space-y-4"></div>
+        </section>
+
+        <!-- ===================== TAB 3: 마스터 로드맵 ===================== -->
+        <section id="tab-roadmap" class="tab-panel hidden space-y-5">
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+            <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">2027~2028 마스터 로드맵</h1>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+              2027년 상반기는 <strong>ADsP · SQLD · 컴활 2급 · TOEIC 700+</strong> 취득 목표,
+              2027년 하반기~2028년 8월은 <strong>전공 · 코딩 · TOEIC Speaking</strong> 메인으로 운영합니다.
+            </p>
+            <div class="mt-4">
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                <span class="text-slate-600 dark:text-slate-300">전체 로드맵 달성률</span>
+                <span class="text-indigo-600 dark:text-indigo-400" id="roadmapOverallText">0%</span>
+              </div>
+              <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="roadmapOverallBar" class="h-full bg-gradient-to-r from-indigo-600 to-emerald-500 rounded-full transition-all duration-300" style="width: 0%;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1" id="phaseFilterBar"></div>
+          <div id="roadmapList" class="space-y-4"></div>
+        </section>
+
+        <!-- ===================== TAB 4: 자격증·어학 ===================== -->
+        <section id="tab-certs" class="tab-panel hidden space-y-5">
+          <div>
+            <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">자격증 · 어학</h1>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">2027년 상반기 취득 목표(ADsP, SQLD, 컴활 2급, TOEIC 700+)와 전역 전 목표(TOEIC Speaking)를 관리하세요.</p>
+          </div>
+          <div id="certs-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </section>
+
+        <!-- ===================== TAB 5: 전공 ===================== -->
+        <section id="tab-majors" class="tab-panel hidden space-y-5">
+          <div>
+            <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">전공 (18개월 커리큘럼)</h1>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">핵심 5과목(재료구조물성, 재료전자기물성, 물리화학 1, 물리화학 2, 공업수학 2)과 재수강 대비 2과목(공업수학 1, 생명과학)의 단원별 진도를 체크하세요.</p>
+          </div>
+
+          <div>
+            <h2 class="font-bold text-base mb-3 flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+              핵심 전공 5과목
+            </h2>
+            <div id="majors-core-list" class="space-y-3.5"></div>
+          </div>
+
+          <div>
+            <h2 class="font-bold text-base mb-3 flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+              재수강 대비 2과목
+            </h2>
+            <div id="majors-retake-list" class="space-y-3.5"></div>
+          </div>
+        </section>
+
+        <!-- ===================== TAB 6: 논문 ===================== -->
+        <section id="tab-papers" class="tab-panel hidden space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+              <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">논문 (Research Day 로그북)</h1>
+              <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">매주 일요일 고려대 신소재공학부 연구 분야 논문의 Abstract·Figure를 탐색하고 핵심 내용을 기록하세요.</p>
+            </div>
+            <button id="openAddPaperBtn" type="button" class="shrink-0 px-4 py-2.5 rounded-xl text-xs font-bold bg-violet-600 hover:bg-violet-700 text-white shadow-sm transition-colors">
+              + 논문 기록 추가
+            </button>
+          </div>
+
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm flex items-center justify-between gap-3">
+            <div class="text-xs font-semibold text-slate-600 dark:text-slate-300">기록 완료 현황</div>
+            <div class="flex items-center gap-3 flex-1 max-w-xs">
+              <div class="flex-1 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="paper-progress-bar" class="h-full bg-violet-600 rounded-full transition-all duration-300" style="width:0%"></div>
+              </div>
+              <span id="paper-progress-text" class="text-xs font-bold text-violet-600 dark:text-violet-400 shrink-0">0/0</span>
+            </div>
+          </div>
+
+          <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1" id="paperFilterBar"></div>
+          <div id="paperList" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></div>
+        </section>
+
+        <!-- ===================== TAB 7: 통계 ===================== -->
+        <section id="tab-stats" class="tab-panel hidden space-y-5">
+          <div>
+            <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">통계</h1>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">원하는 주차(1주차~87주차)를 선택해 일별·카테고리별 달성률과 장기 로드맵 진행률을 확인하세요.</p>
+          </div>
+
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-3.5 sm:p-4 shadow-sm">
+            <div class="flex flex-wrap items-center gap-2">
+              <button id="statsPrevWeekBtn" type="button" class="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-sm font-bold disabled:opacity-40" aria-label="이전 주 통계">◀</button>
+              <select id="statsWeekSelector" class="flex-1 min-w-[200px] px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-semibold"></select>
+              <button id="statsNextWeekBtn" type="button" class="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-sm font-bold disabled:opacity-40" aria-label="다음 주 통계">▶</button>
+            </div>
+            <div class="mt-3.5">
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                <span class="text-slate-600 dark:text-slate-300" id="statsWeekSummaryLabel">선택 주차 전체 달성률</span>
+                <span class="text-indigo-600 dark:text-indigo-400" id="statsWeekSummaryText">0% (0 / 0)</span>
+              </div>
+              <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                <div id="statsWeekSummaryBar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width:0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+              <h2 class="font-bold text-base mb-4" id="statsDayTitle">선택 주차 일별 완료율</h2>
+              <div id="stats-day-bars" class="space-y-3"></div>
+            </div>
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm">
+              <h2 class="font-bold text-base mb-4" id="statsCatTitle">선택 주차 카테고리별 완료율</h2>
+              <div id="stats-category-bars" class="space-y-3.5"></div>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm space-y-4">
+            <div class="flex items-center justify-between">
+              <h2 class="font-bold text-base">2027~2028 로드맵 Phase별 진행률</h2>
+              <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400" id="statsRoadmapSummary">0%</span>
+            </div>
+            <div id="stats-roadmap-bars" class="space-y-3.5"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- 모바일 하단 스크롤 탭 바 (7개 탭) -->
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-t border-slate-200 dark:border-slate-800 px-2 pt-2 pb-[calc(env(safe-area-inset-bottom,0px)+0.5rem)] flex overflow-x-auto no-scrollbar gap-1">
+    <button data-tab="dashboard" class="mobile-nav-btn shrink-0 min-w-[58px] flex flex-col items-center gap-0.5 py-1 px-1.5 rounded-xl text-[10px] font-semibold">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+      대시보드
+    </button>
+    <button data-tab="planner" class="mobile-nav-btn shrink-0 min-w-[58px] flex flex-col items-center gap-0.5 py-1 px-1.5 rounded-xl text-[10px] font-semibold">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+      플래너
+    </button>
+    <button data-tab="roadmap" class="mobile-nav-btn shrink-0 min-w-[58px] flex flex-col items-center gap-0.5 py-1 px-1.5 rounded-xl text-[10px] font-semibold">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+      로드맵
+    </button>
+    <button data-tab="certs" class="mobile-nav-btn shrink-0 min-w-[58px] flex flex-col items-center gap-0.5 py-1 px-1.5 rounded-xl text-[10px] font-semibold">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+      자격증
+    </button>
+    <button data-tab="majors" class="mobile-nav-btn shrink-0 min-w-[58px] flex flex-col items-center gap-0.5 py-1 px-1.5 rounded-xl text-[10px] font-semibold">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+      전공
+    </button>
+    <button data-tab="papers" class="mobile-nav-btn shrink-0 min-w-[58px] flex flex-col items-center gap-0.5 py-1 px-1.5 rounded-xl text-[10px] font-semibold">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></svg>
+      논문
+    </button>
+    <button data-tab="stats" class="mobile-nav-btn shrink-0 min-w-[58px] flex flex-col items-center gap-0.5 py-1 px-1.5 rounded-xl text-[10px] font-semibold">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+      통계
+    </button>
+  </nav>
+
+  <!-- 새 일정 추가 모달 -->
+  <div id="addModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-md p-5 shadow-xl">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-bold text-lg">새 일정 추가</h3>
+        <button id="closeAddModalBtn" type="button" class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-xl leading-none">&times;</button>
+      </div>
+      <form id="addTaskForm" class="space-y-3.5">
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">날짜</label>
+          <select id="taskDayInput" required class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm"></select>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">시간</label>
+            <input id="taskTimeInput" type="text" placeholder="예: 18:00~19:00" class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm" required />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">카테고리</label>
+            <select id="taskCategoryInput" class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm">
+              <option value="ADsP">ADsP</option>
+              <option value="SQLD">SQLD</option>
+              <option value="컴활 2급">컴활 2급</option>
+              <option value="TOEIC">TOEIC</option>
+              <option value="Python">Python</option>
+              <option value="전공">전공</option>
+              <option value="Research">Research</option>
+              <option value="운동">운동</option>
+              <option value="알바">알바</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">일정 제목</label>
+          <input id="taskTitleInput" type="text" placeholder="예: 재료구조물성 상태도 복습" class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm" required />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">세부 메모 (선택)</label>
+          <input id="taskSublineInput" type="text" placeholder="예: 핵심 개념 정리" class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm" />
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button id="cancelAddModalBtn" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800">취소</button>
+          <button type="submit" class="px-4 py-2 rounded-xl text-sm font-bold bg-indigo-600 hover:bg-indigo-700 text-white">추가하기</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 선택 주차 초기화 확인 모달 -->
+  <div id="resetModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-sm p-5 shadow-xl">
+      <h3 class="font-bold text-base" id="resetModalTitle">선택 주차 진행률을 초기화할까요?</h3>
+      <p class="text-xs text-slate-500 dark:text-slate-400 mt-1.5">현재 보고 있는 주차의 체크박스만 해제됩니다. 다른 주차·로드맵·전공·논문 기록은 유지됩니다.</p>
+      <div class="flex justify-end gap-2 mt-5">
+        <button id="cancelResetBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800">취소</button>
+        <button id="confirmResetBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold bg-rose-600 hover:bg-rose-700 text-white">초기화</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 논문 기록 추가/수정 모달 -->
+  <div id="paperModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl w-full max-w-md p-5 shadow-xl">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="font-bold text-lg" id="paperModalTitle">논문 기록 추가</h3>
+        <button id="closePaperModalBtn" type="button" class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-xl leading-none">&times;</button>
+      </div>
+      <form id="paperForm" class="space-y-3.5">
+        <input type="hidden" id="paperIdInput" />
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">날짜</label>
+            <input id="paperDateInput" type="date" class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm" required />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">연구 분야</label>
+            <select id="paperFieldInput" class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm">
+              <option value="구조·금속">구조·금속</option>
+              <option value="정보·전자">정보·전자</option>
+              <option value="에너지·환경">에너지·환경</option>
+              <option value="바이오·나노">바이오·나노</option>
+              <option value="공정·계산">공정·계산</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">논문 제목 / 탐색 주제</label>
+          <input id="paperTitleInput" type="text" placeholder="예: 고엔트로피 합금의 미세조직 제어" class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm" required />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1">핵심 Abstract / Figure 요약</label>
+          <textarea id="paperSummaryInput" rows="3" placeholder="논문의 핵심 문제, 접근법, Figure 인사이트를 적어주세요." class="w-full px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm resize-none"></textarea>
+        </div>
+        <label class="inline-flex items-center gap-2 text-xs font-semibold cursor-pointer">
+          <input id="paperDoneInput" type="checkbox" class="w-4 h-4 rounded accent-violet-600" />
+          리딩 및 요약 완료
+        </label>
+        <div class="flex justify-end gap-2 pt-2">
+          <button id="cancelPaperModalBtn" type="button" class="px-4 py-2 rounded-xl text-sm font-semibold border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800">취소</button>
+          <button type="submit" class="px-4 py-2 rounded-xl text-sm font-bold bg-violet-600 hover:bg-violet-700 text-white">저장하기</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // ================== 1. 상수 및 유틸 ==================
+    const KOR_DOW = ['일', '월', '화', '수', '목', '금', '토'];
+    const pad2 = function (n) { return String(n).padStart(2, '0'); };
+    const toDateStr = function (d) { return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); };
+    const toShortDate = function (d) { return (d.getMonth() + 1) + '/' + d.getDate() + ' (' + KOR_DOW[d.getDay()] + ')'; };
+    const toDotDate = function (d) { return d.getFullYear() + '.' + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate()); };
+    const addDays = function (d, n) {
+      const r = new Date(d.getTime());
+      r.setDate(r.getDate() + n);
+      return r;
+    };
+
+    const getRefToday = function () {
+      const now = new Date();
+      const base = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const fallback = new Date(2027, 0, 2);
+      return base < new Date(2026, 9, 8) ? fallback : base;
+    };
+
+    const SHIFT_STYLE = {
+      '주간': 'bg-blue-100 text-blue-700 dark:bg-blue-500/20 dark:text-blue-300',
+      '야간': 'bg-purple-100 text-purple-700 dark:bg-purple-500/20 dark:text-purple-300',
+      '비번': 'bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-300',
+      '휴무': 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300',
+    };
+
+    const CAT_STYLE = {
+      'ADsP': 'bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300',
+      'SQLD': 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-300',
+      'TOEIC': 'bg-cyan-100 text-cyan-700 dark:bg-cyan-500/20 dark:text-cyan-300',
+      '컴활 2급': 'bg-teal-100 text-teal-700 dark:bg-teal-500/20 dark:text-teal-300',
+      '전공': 'bg-blue-100 text-blue-700 dark:bg-blue-500/20 dark:text-blue-300',
+      'Python': 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300',
+      'Research': 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-300',
+      '운동': 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300',
+      '알바': 'bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-300',
+    };
+
+    const CAT_BAR_COLOR = {
+      'ADsP': 'bg-indigo-600',
+      'SQLD': 'bg-sky-500',
+      'TOEIC': 'bg-cyan-500',
+      '컴활 2급': 'bg-teal-500',
+      '전공': 'bg-blue-600',
+      'Python': 'bg-emerald-500',
+      'Research': 'bg-violet-500',
+      '운동': 'bg-rose-500',
+      '알바': 'bg-amber-500',
+    };
+
+    const FIELD_STYLE = {
+      '구조·금속': 'bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300',
+      '정보·전자': 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-300',
+      '에너지·환경': 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300',
+      '바이오·나노': 'bg-rose-100 text-rose-700 dark:bg-rose-500/20 dark:text-rose-300',
+      '공정·계산': 'bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-300',
+    };
+
+    // ================== 2. 1주차 정확한 28개 일정 ==================
+    const WEEK1_DAYS = [
+      { id: '2027-01-02', label: '1/2 (토)', shift: '휴무', extra: '' },
+      { id: '2027-01-03', label: '1/3 (일)', shift: '휴무', extra: 'Research Day' },
+      { id: '2027-01-04', label: '1/4 (월)', shift: '주간', extra: '' },
+      { id: '2027-01-05', label: '1/5 (화)', shift: '야간', extra: '' },
+      { id: '2027-01-06', label: '1/6 (수)', shift: '비번', extra: '' },
+      { id: '2027-01-07', label: '1/7 (목)', shift: '휴무', extra: '' },
+      { id: '2027-01-08', label: '1/8 (금)', shift: '주간', extra: '' },
+      { id: '2027-01-09', label: '1/9 (토)', shift: '휴무', extra: '' },
+      { id: '2027-01-10', label: '1/10 (일)', shift: '야간', extra: 'Research Day' },
+    ];
+
+    const WEEK1_TASKS = [
+      { id: 'w1_t1', week: 1, dayId: '2027-01-02', time: '09:00', title: '헬스 운동', category: '운동', subline: '' },
+      { id: 'w1_t2', week: 1, dayId: '2027-01-02', time: '14:00~17:30', title: '주말 아르바이트', category: '알바', subline: '' },
+      { id: 'w1_t3', week: 1, dayId: '2027-01-02', time: '20:00~22:30', title: 'ADsP 1과목 (데이터의 이해) 꿈라 PDF 회독 + OX', category: 'ADsP', subline: 'GoodNotes로 핵심 개념·용어 밑줄 정리' },
+      { id: 'w1_t4', week: 1, dayId: '2027-01-02', time: '22:30~23:00', title: 'Python 1회차: 변수·자료형 (30분)', category: 'Python', subline: '' },
+      { id: 'w1_t5', week: 1, dayId: '2027-01-03', time: '09:00', title: '헬스 운동', category: '운동', subline: '' },
+      { id: 'w1_t6', week: 1, dayId: '2027-01-03', time: '14:00~17:30', title: '주말 아르바이트', category: '알바', subline: '' },
+      { id: 'w1_t7', week: 1, dayId: '2027-01-03', time: '20:00~23:00', title: 'Research Day: 구조·금속 분야 논문 Abstract·Figure 읽기', category: 'Research', subline: '고려대 신소재공학부 연구실 논문 1편 탐색 및 기록' },
+      { id: 'w1_t8', week: 1, dayId: '2027-01-04', time: '20:00~22:30', title: 'SQLD 1과목 (데이터 모델링의 이해) 꿈라 회독', category: 'SQLD', subline: '엔터티, 속성, 관계, 식별자 기본 개념 정리' },
+      { id: 'w1_t9', week: 1, dayId: '2027-01-04', time: '22:30~23:00', title: 'Python 2회차: 입출력·연산자 (30분)', category: 'Python', subline: '' },
+      { id: 'w1_t10', week: 1, dayId: '2027-01-05', time: '08:00', title: '헬스 운동', category: '운동', subline: '' },
+      { id: 'w1_t11', week: 1, dayId: '2027-01-05', time: '14:00~16:30', title: 'ADsP 1과목 무료 CBT 기출/오답 정리', category: 'ADsP', subline: '야간 근무일은 신규 암기보다 문제 풀이 위주' },
+      { id: 'w1_t12', week: 1, dayId: '2027-01-05', time: '16:30~17:00', title: 'Python 3회차: 조건문 if/elif/else (30분)', category: 'Python', subline: '' },
+      { id: 'w1_t13', week: 1, dayId: '2027-01-06', time: '09:30', title: '헬스 운동', category: '운동', subline: '' },
+      { id: 'w1_t14', week: 1, dayId: '2027-01-06', time: '20:00~22:30', title: 'SQLD 1과목 심화 + 노랭이 1과목 문제 풀이', category: 'SQLD', subline: '헷갈리는 개념 및 틀린 문제 표시' },
+      { id: 'w1_t15', week: 1, dayId: '2027-01-06', time: '22:30~23:00', title: 'Python 4회차: 반복문 for/while (30분)', category: 'Python', subline: '' },
+      { id: 'w1_t16', week: 1, dayId: '2027-01-07', time: '08:00', title: '헬스 운동', category: '운동', subline: '' },
+      { id: 'w1_t17', week: 1, dayId: '2027-01-07', time: '20:00~22:30', title: 'ADsP 2과목 (데이터 분석 기획) 꿈라 PDF 회독', category: 'ADsP', subline: '분석 방법론, 분석 마스터플랜 핵심 흐름 파악' },
+      { id: 'w1_t18', week: 1, dayId: '2027-01-07', time: '22:30~23:00', title: 'Python 5회차: 함수·매개변수·스코프 (30분)', category: 'Python', subline: '' },
+      { id: 'w1_t19', week: 1, dayId: '2027-01-08', time: '06:00', title: '헬스 운동', category: '운동', subline: '' },
+      { id: 'w1_t20', week: 1, dayId: '2027-01-08', time: '20:00~23:00', title: 'SQLD 2과목 (SQL 기본) SELECT·WHERE·함수 기초', category: 'SQLD', subline: '주 5회 Python 완료 후 SQLD 집중' },
+      { id: 'w1_t21', week: 1, dayId: '2027-01-09', time: '09:00', title: '헬스 운동', category: '운동', subline: '' },
+      { id: 'w1_t22', week: 1, dayId: '2027-01-09', time: '14:00~17:30', title: '주말 아르바이트', category: '알바', subline: '' },
+      { id: 'w1_t23', week: 1, dayId: '2027-01-09', time: '20:00~22:30', title: 'ADsP 2과목 분석 마스터플랜·거버넌스 기출 풀이', category: 'ADsP', subline: '1주차 ADsP 1·2과목 오답 복습' },
+      { id: 'w1_t24', week: 1, dayId: '2027-01-09', time: '22:30~23:00', title: 'Python 6회차: 리스트·튜플 (30분)', category: 'Python', subline: '' },
+      { id: 'w1_t25', week: 1, dayId: '2027-01-10', time: '09:00', title: '헬스 운동', category: '운동', subline: '' },
+      { id: 'w1_t26', week: 1, dayId: '2027-01-10', time: '14:00~17:30', title: '주말 아르바이트', category: '알바', subline: '' },
+      { id: 'w1_t27', week: 1, dayId: '2027-01-10', time: '20:00~22:30', title: 'Research Day: 정보·전자 분야 논문 Abstract·Figure 읽기', category: 'Research', subline: '주말 야간 근무일 규칙 적용 (20:00~23:00)' },
+      { id: 'w1_t28', week: 1, dayId: '2027-01-10', time: '22:30~23:00', title: 'Python 7회차: 딕셔너리·셋 (30분)', category: 'Python', subline: '' },
+    ];
+
+    // ================== 3. 2~87주차 자동 생성 (2027.01.11 ~ 2028.08.31) ==================
+    function getPhaseMeta(w) {
+      if (w <= 13) return { id: 'p1', label: 'Phase 1', desc: 'ADsP(27.2.27) · SQLD(27.3.13) · Python 기초' };
+      if (w <= 26) return { id: 'p2', label: 'Phase 2', desc: '컴활 2급 · TOEIC 700+ 집중 취득 (상반기 목표)' };
+      if (w <= 52) return { id: 'p3', label: 'Phase 3', desc: '전공 복습 메인 (재료구조물성·재료전자기물성·물리화학 1·2·공업수학 2) & 코딩' };
+      return { id: 'p4', label: 'Phase 4', desc: '전공 심화 · 재수강 대비(공업수학 1·생명과학) · TOEIC Speaking · 복학 준비' };
+    }
+
+    const WEEKS = [{
+      week: 1,
+      startDate: '2027-01-02',
+      endDate: '2027-01-10',
+      label: '1주차 (2027.01.02 ~ 01.10)',
+      phase: getPhaseMeta(1),
+      days: WEEK1_DAYS,
+    }];
+    const ALL_DEFAULT_TASKS = WEEK1_TASKS.slice();
+
+    const CYCLE_FROM_JAN11 = ['비번', '휴무', '주간', '야간'];
+    const p1Topics = [
+      ['ADsP 3과목 (데이터 분석) 개념 회독', 'SQLD 2과목 JOIN·서브쿼리 학습'],
+      ['ADsP 기출문제집 모의고사 + 오답', 'SQLD 노랭이 2과목 핵심 풀이'],
+      ['ADsP 통계·회귀·분류 집중 복습', 'SQLD 윈도우 함수·계층형 쿼리'],
+      ['ADsP 파이널 모의고사 (2/27 시험 대비)', 'SQLD 기출 변형 오답 노트'],
+    ];
+    const p3Topics = [
+      ['재료구조물성: 결정구조·XRD·밀러지수', 'Python 데이터 분석(NumPy/Pandas) 실습'],
+      ['재료전자기물성: 자유전자 모형·밴드이론', '재료구조물성: 결함·확산·상태도 복습'],
+      ['물리화학 1: 열역학 법칙·깁스 자유에너지', '재료전자기물성: 반도체·도핑 개념'],
+      ['물리화학 2: 양자역학 기초·분광학', '공업수학 2: 벡터미적분·푸리에 급수'],
+    ];
+    const p4Topics = [
+      ['공업수학 1 (재수강 대비): 상미분방정식·라플라스', 'TOEIC Speaking 실전 템플릿 연습'],
+      ['생명과학 (재수강 대비): 세포·유전·단백질', '재료구조물성·재료전자기물성 핵심 요약'],
+      ['물리화학 1·2 핵심 공식 총정리', 'TOEIC Speaking 모의 응답 훈련'],
+      ['공업수학 2: 편미분방정식(PDE) 점검', '2028-2학기 복학 대비 전공 노트 정리'],
+    ];
+    const researchFields = ['구조·금속', '정보·전자', '에너지·환경', '바이오·나노', '공정·계산'];
+
+    const endLimit = new Date(2028, 7, 31);
+    let cursor = new Date(2027, 0, 11);
+    let dayOffset = 0;
+
+    for (let w = 2; w <= 87; w++) {
+      const days = [];
+      const wStart = new Date(cursor.getTime());
+      let wEnd = new Date(cursor.getTime());
+      const phase = getPhaseMeta(w);
+
+      for (let i = 0; i < 7; i++) {
+        const cur = addDays(wStart, i);
+        if (cur > endLimit) break;
+        wEnd = cur;
+        const dateId = toDateStr(cur);
+        const dow = cur.getDay();
+        const shift = CYCLE_FROM_JAN11[dayOffset % 4];
+        dayOffset++;
+        const extra = dow === 0 ? 'Research Day' : '';
+        days.push({ id: dateId, label: toShortDate(cur), shift: shift, extra: extra });
+
+        const gymTime = shift === '주간' ? '06:00' : (shift === '비번' ? '09:30' : '08:30');
+        ALL_DEFAULT_TASKS.push({
+          id: 'w' + w + '_d' + i + '_gym',
+          week: w,
+          dayId: dateId,
+          time: gymTime,
+          title: '헬스 운동',
+          category: '운동',
+          subline: shift + ' 근무일 루틴',
+        });
+
+        if (dow === 0 || dow === 6) {
+          ALL_DEFAULT_TASKS.push({
+            id: 'w' + w + '_d' + i + '_pt',
+            week: w,
+            dayId: dateId,
+            time: '14:00~17:30',
+            title: '주말 아르바이트',
+            category: '알바',
+            subline: '',
+          });
+        }
+
+        if (dow === 0) {
+          const rf = researchFields[w % researchFields.length];
+          ALL_DEFAULT_TASKS.push({
+            id: 'w' + w + '_d' + i + '_res',
+            week: w,
+            dayId: dateId,
+            time: '20:00~22:30',
+            title: 'Research Day: ' + rf + ' 분야 논문 Abstract·Figure 읽기',
+            category: 'Research',
+            subline: '고려대 신소재공학부 연구 분야 탐색 및 로그북 기록',
+          });
+          continue;
+        }
+
+        const studyTime = shift === '야간' ? '14:00~16:30' : '20:00~22:30';
+        const subTime = shift === '야간' ? '16:30~17:00' : '22:30~23:00';
+
+        if (w <= 13) {
+          const pair = p1Topics[(w - 2) % p1Topics.length];
+          const isAdsp = dow % 2 === 0;
+          const cat = w <= 8 ? (isAdsp ? 'ADsP' : 'SQLD') : (w <= 11 ? 'SQLD' : 'TOEIC');
+          const title = w <= 8 ? (isAdsp ? pair[0] : pair[1]) : (w <= 11 ? ('SQLD 파이널 (3/13 시험 대비) · ' + pair[1]) : 'TOEIC 전환 워밍업 (어휘·LC 기초)');
+          ALL_DEFAULT_TASKS.push({
+            id: 'w' + w + '_d' + i + '_main',
+            week: w,
+            dayId: dateId,
+            time: studyTime,
+            title: title,
+            category: cat,
+            subline: shift === '야간' ? '야간 근무일: 기출·오답 위주 진행' : '개념 정리 + 문제 풀이',
+          });
+          if (i < 5) {
+            ALL_DEFAULT_TASKS.push({
+              id: 'w' + w + '_d' + i + '_py',
+              week: w,
+              dayId: dateId,
+              time: subTime,
+              title: 'Python 실습 (' + w + '주차-' + (i + 1) + '회차, 30분)',
+              category: 'Python',
+              subline: '기초 문법 및 데이터 처리 연습',
+            });
+          }
+        } else if (w <= 26) {
+          const isToeic = dow % 2 === 1;
+          ALL_DEFAULT_TASKS.push({
+            id: 'w' + w + '_d' + i + '_main',
+            week: w,
+            dayId: dateId,
+            time: studyTime,
+            title: isToeic ? ('TOEIC 700+ 집중 학습 (' + w + '주차 RC/LC 기출)') : ('컴활 2급 ' + (w <= 19 ? '필기 (시나공)' : '실기 (스프레드시트)') + ' 학습'),
+            category: isToeic ? 'TOEIC' : '컴활 2급',
+            subline: '2027년 상반기 취득 목표',
+          });
+        } else if (w <= 52) {
+          const pair = p3Topics[(w - 27) % p3Topics.length];
+          const isCoding = dow === 3 || dow === 6;
+          ALL_DEFAULT_TASKS.push({
+            id: 'w' + w + '_d' + i + '_main',
+            week: w,
+            dayId: dateId,
+            time: studyTime,
+            title: isCoding ? 'Python / 데이터 분석 코딩 실습' : (dow % 2 === 1 ? pair[0] : pair[1]),
+            category: isCoding ? 'Python' : '전공',
+            subline: '2027 하반기: 전공 · 코딩 메인 집중',
+          });
+        } else {
+          const pair = p4Topics[(w - 53) % p4Topics.length];
+          const isTos = (dow === 3 || dow === 6) && w <= 79;
+          ALL_DEFAULT_TASKS.push({
+            id: 'w' + w + '_d' + i + '_main',
+            week: w,
+            dayId: dateId,
+            time: studyTime,
+            title: isTos ? 'TOEIC Speaking 실전 템플릿·모의 응답' : (dow % 2 === 1 ? pair[0] : pair[1]),
+            category: isTos ? 'TOEIC' : '전공',
+            subline: w >= 80 ? '2028-07-07 전역 후 2학기 복학 최종 준비' : '전공 심화 & 재수강 대비 & 토스 병행',
+          });
+        }
+      }
+
+      WEEKS.push({
+        week: w,
+        startDate: toDateStr(wStart),
+        endDate: toDateStr(wEnd),
+        label: w + '주차 (' + toDotDate(wStart) + ' ~ ' + pad2(wEnd.getMonth() + 1) + '.' + pad2(wEnd.getDate()) + ')',
+        phase: phase,
+        days: days,
+      });
+
+      cursor = addDays(wStart, 7);
+      if (cursor > endLimit) break;
+    }
+
+    // ================== 4. 로드맵 / 자격증 / 전공 / 논문 데이터 ==================
+    const ROADMAP_PHASES = [
+      {
+        id: 'p1', badge: 'Phase 1', title: 'ADsP & SQLD 동시 공략', period: '2027.01 ~ 2027.03 (1~13주차)', color: 'indigo',
+        desc: '데이터 자격증 2종을 최우선으로 취득하고 Python 기초·일요일 Research Day 루틴을 정착시킵니다.',
+        items: [
+          { id: 'rm1', title: 'ADsP 1~3과목 꿈꾸는 라이언 PDF + GoodNotes 회독', sub: '2027-01-02 ~ 02-27' },
+          { id: 'rm2', title: 'ADsP 시험 응시 및 합격', sub: '2027-02-27 (토)' },
+          { id: 'rm3', title: 'SQLD 1·2과목 꿈라 PDF + 노랭이 문제 풀이', sub: '2027-01-02 ~ 03-13' },
+          { id: 'rm4', title: 'SQLD 시험 응시 및 합격', sub: '2027-03-13 (토)' },
+          { id: 'rm5', title: 'Python 기초 (주 5회 30분) 루틴 완주', sub: '자료형·제어문·함수·자료구조' },
+        ],
+      },
+      {
+        id: 'p2', badge: 'Phase 2', title: '컴활 2급 & TOEIC 700+ (상반기 목표)', period: '2027.03 ~ 2027.06 (14~26주차)', color: 'sky',
+        desc: '2027년 상반기까지 컴활 2급과 TOEIC 700+를 취득 완료하여 기본 스펙을 마무리합니다.',
+        items: [
+          { id: 'rm6', title: '컴활 2급 필기·실기 학습 및 취득', sub: '시나공 필기·실기 (스프레드시트 집중)' },
+          { id: 'rm7', title: 'TOEIC 집중 학습 (RC/LC 기출 및 영단어)', sub: '2027년 3월 중순 ~ 6월' },
+          { id: 'rm8', title: 'TOEIC 700+ 목표 점수 달성', sub: '상반기 내 취득 완료 목표' },
+        ],
+      },
+      {
+        id: 'p3', badge: 'Phase 3', title: '전공 복습 & 코딩 메인 (하반기)', period: '2027.07 ~ 2027.12 (27~52주차)', color: 'emerald',
+        desc: '하반기부터 전공 5과목(재료구조물성·재료전자기물성·물리화학 1·2·공업수학 2)과 Python/데이터 코딩을 메인으로 집중합니다.',
+        items: [
+          { id: 'rm9', title: '재료구조물성 핵심 복습 (결정구조·XRD·결함·상태도)', sub: 'Phase 3 메인 과목' },
+          { id: 'rm10', title: '재료전자기물성 핵심 복습 (밴드이론·반도체·자성)', sub: 'Phase 3 메인 과목' },
+          { id: 'rm11', title: '물리화학 1·2 및 공업수학 2 복습', sub: '열역학·양자/분광·벡터미적분' },
+          { id: 'rm12', title: 'Python 데이터 분석·시각화 프로젝트 1개 정리', sub: 'NumPy·Pandas·Matplotlib 활용' },
+        ],
+      },
+      {
+        id: 'p4', badge: 'Phase 4', title: '전공 심화 · 재수강 대비 · 토스 & 전역(28.7.7)', period: '2028.01 ~ 2028.08 (53~87주차)', color: 'violet',
+        desc: '재수강 대비 2과목과 TOEIC Speaking을 전역 전 마무리하고 2028년 7월 7일 소집해제 후 복학을 준비합니다.',
+        items: [
+          { id: 'rm13', title: '재수강 대비: 공업수학 1 핵심 점검', sub: '상미분방정식·라플라스 변환·선형대수' },
+          { id: 'rm14', title: '재수강 대비: 생명과학 핵심 점검', sub: '세포구조·유전·단백질 합성' },
+          { id: 'rm15', title: 'TOEIC Speaking 목표 등급 취득', sub: '2028-07-07 전역 전 완료' },
+          { id: 'rm16', title: '소집해제(2028-07-07) 및 2학기 복학 최종 준비', sub: '전공 요약노트 총정리' },
+        ],
+      },
+    ];
+
+    const CERTS_DATA = [
+      { id: 'c_adsp', name: 'ADsP', target: '2027-02-27 (토) · Phase 1', resources: ['꿈꾸는 라이언 PDF', 'GoodNotes', '무료 CBT'] },
+      { id: 'c_sqld', name: 'SQLD', target: '2027-03-13 (토) · Phase 1', resources: ['꿈꾸는 라이언 PDF', '노랭이'] },
+      { id: 'c_comhwal2', name: '컴활 2급', target: '2027 상반기 (3~6월) · Phase 2', resources: ['시나공 필기', '시나공 실기'] },
+      { id: 'c_toeic', name: 'TOEIC 700+', target: '2027 상반기 (3~6월) · Phase 2', resources: ['RC/LC 기출', '영단어'] },
+      { id: 'c_tos', name: 'TOEIC Speaking', target: '전역 전 (~2028-07-07) · Phase 4', resources: ['실전 템플릿', '모의 응답'] },
+    ];
+
+    const MAJORS_DATA = [
+      {
+        id: 'm_struct', group: 'core', name: '재료구조물성', period: 'Phase 3~4 (2027 하반기 ~ 2028)',
+        chapters: ['1. 원자결합과 결정구조 기초', '2. 결정방향·결정면과 밀러지수', '3. X선 회절(XRD)과 브래그 법칙', '4. 점결함·선결함(전위)·면결함', '5. 고체 내 확산과 픽의 법칙', '6. 이원계 상태도와 지렛대 규칙', '7. Fe-C 상태도와 미세조직 제어', '8. 기계적 성질·응력-변형률 선도'],
+      },
+      {
+        id: 'm_em', group: 'core', name: '재료전자기물성', period: 'Phase 3~4 (2027 하반기 ~ 2028)',
+        chapters: ['1. 자유전자 모형과 전기전도도', '2. 에너지 밴드 이론과 도체/반도체/절연체', '3. 진성·외인성 반도체와 도핑', '4. 캐리어 이동도·페르미 준위·p-n 접합', '5. 유전체·분극 메커니즘', '6. 강유전·압전·초전 재료 기초', '7. 자성체의 분류 (반·상·강자성)', '8. 자기이력곡선과 광학적 성질 기초'],
+      },
+      {
+        id: 'm_pchem1', group: 'core', name: '물리화학 1', period: 'Phase 3 (2027 하반기)',
+        chapters: ['1. 이상기체와 실제기체 상태방정식', '2. 열역학 제1법칙과 엔탈피', '3. 열역학 제2법칙과 엔트로피', '4. 헬름홀츠·깁스 자유에너지', '5. 순수물질의 상평형과 상도표', '6. 혼합물·용액의 열역학과 화학퍼텐셜'],
+      },
+      {
+        id: 'm_pchem2', group: 'core', name: '물리화학 2', period: 'Phase 4 (2028 상반기)',
+        chapters: ['1. 양자역학 기초와 슈뢰딩거 방정식', '2. 상자 속 입자와 조화진동자', '3. 원자 구조와 분자 오비탈 기초', '4. 분광학 (회전·진동·전자 스펙트럼)', '5. 화학 반응속도론과 활성화 에너지', '6. 전기화학 기초와 네른스트 식'],
+      },
+      {
+        id: 'm_math2', group: 'core', name: '공업수학 2', period: 'Phase 3~4 (2027 하반기 ~ 2028)',
+        chapters: ['1. 벡터미분과 기울기·발산·회전', '2. 선적분·면적분과 그린/스토크스 정리', '3. 푸리에 급수와 주기함수 전개', '4. 푸리에 변환 기초', '5. 편미분방정식(열·파동 방정식) 기초'],
+      },
+      {
+        id: 'r_math1', group: 'retake', name: '공업수학 1', period: '재수강 대비 · Phase 4',
+        chapters: ['1. 1계 상미분방정식 (변수분리·선형)', '2. 2계 제차/비제차 선형 ODE', '3. 라플라스 변환과 역변환', '4. 행렬·행렬식·고유값과 고유벡터', '5. 연립 미분방정식 기초'],
+      },
+      {
+        id: 'r_bio', group: 'retake', name: '생명과학', period: '재수강 대비 · Phase 4',
+        chapters: ['1. 세포 구조와 세포막 수송', '2. 탄수화물·지질·단백질·핵산', '3. 세포 호흡과 광합성 에너지 대사', '4. DNA 복제·전사·번역 (중심원리)', '5. 유전 법칙과 분자생물학 기초'],
+      },
+    ];
+
+    const DEFAULT_PAPERS = [
+      { id: 'pp_1', date: '2027-01-03', field: '구조·금속', title: '1주차 Research Day: 구조·금속 분야 논문 탐색', summary: '고려대 신소재공학부 구조·금속 연구실 논문 1편 Abstract 및 핵심 Figure(XRD·SEM) 정리', done: false },
+      { id: 'pp_2', date: '2027-01-10', field: '정보·전자', title: '1주차 Research Day: 정보·전자 분야 논문 탐색', summary: '차세대 반도체 소자/산화물 박막 관련 연구실 논문 Abstract 및 I-V 특성 Figure 정리', done: false },
+      { id: 'pp_3', date: '2027-01-17', field: '에너지·환경', title: '이차전지 양극재 및 고체전해질 최신 리뷰', summary: '고용량 양극재의 열화 메커니즘과 충방전 그래프(Figure 1~2) 핵심 포인트 정리', done: false },
+      { id: 'pp_4', date: '2027-01-24', field: '바이오·나노', title: '생체적합 나노소재 및 센서 응용', summary: '바이오센서 감도·선택도 측정 그래프와 표면 개질 공정 요약', done: false },
+      { id: 'pp_5', date: '2027-01-31', field: '공정·계산', title: '재료정보학(Materials Informatics) 및 DFT 계산', summary: '머신러닝을 활용한 신소재 물성 예측 파이프라인 Abstract 읽기', done: false },
+    ];
+
+    // ================== 5. 상태 및 localStorage ==================
+    const LS_CHECKS = 'mingyu_checks_v1';
+    const LS_CUSTOM = 'mingyu_custom_v1';
+    const LS_ROADMAP = 'mingyu_roadmap_v1';
+    const LS_CERTS = 'mingyu_certs_v1';
+    const LS_MAJORS = 'mingyu_majors_v1';
+    const LS_PAPERS = 'mingyu_papers_v1';
+    const LS_THEME = 'mingyu_theme_v1';
+
+    let checks = {};
+    let customTasks = [];
+    let roadmapChecks = {};
+    let certsState = {};
+    let majorsChecks = {};
+    let papers = DEFAULT_PAPERS.slice();
+
+    let currentWeekNum = 1;
+    let statsWeekNum = 1;
+    let selectedDay = 'all';
+    let selectedPhase = 'all';
+    let selectedPaperField = '전체';
+    let hideCompleted = false;
+
+    try {
+      const c = localStorage.getItem(LS_CHECKS); if (c) checks = JSON.parse(c);
+      const cu = localStorage.getItem(LS_CUSTOM); if (cu) customTasks = JSON.parse(cu);
+      const rm = localStorage.getItem(LS_ROADMAP); if (rm) roadmapChecks = JSON.parse(rm);
+      const ce = localStorage.getItem(LS_CERTS); if (ce) certsState = JSON.parse(ce);
+      const mj = localStorage.getItem(LS_MAJORS); if (mj) majorsChecks = JSON.parse(mj);
+      const pp = localStorage.getItem(LS_PAPERS); if (pp) papers = JSON.parse(pp);
+    } catch (e) {}
+
+    function saveAll() {
+      try {
+        localStorage.setItem(LS_CHECKS, JSON.stringify(checks));
+        localStorage.setItem(LS_CUSTOM, JSON.stringify(customTasks));
+        localStorage.setItem(LS_ROADMAP, JSON.stringify(roadmapChecks));
+        localStorage.setItem(LS_CERTS, JSON.stringify(certsState));
+        localStorage.setItem(LS_MAJORS, JSON.stringify(majorsChecks));
+        localStorage.setItem(LS_PAPERS, JSON.stringify(papers));
+      } catch (e) {}
+    }
+
+    const getWeekObj = function (wNum) { return WEEKS.find(function (w) { return w.week === wNum; }) || WEEKS[0]; };
+    const getWeekTasks = function (wNum) {
+      return ALL_DEFAULT_TASKS.filter(function (t) { return t.week === wNum; }).concat(customTasks.filter(function (t) { return t.week === wNum; }));
+    };
+
+    function calcDday(targetDateStr) {
+      const today = getRefToday();
+      const parts = targetDateStr.split('-');
+      const target = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+      const diff = Math.ceil((target - today) / 86400000);
+      return diff === 0 ? 'D-DAY' : (diff > 0 ? 'D-' + diff : 'D+' + Math.abs(diff));
+    }
+
+    // ================== 6. 탭 & 테마 전환 ==================
+    function switchTab(tab) {
+      document.querySelectorAll('.tab-panel').forEach(function (p) { p.classList.add('hidden'); });
+      const targetPanel = document.getElementById('tab-' + tab);
+      if (targetPanel) targetPanel.classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach(function (btn) {
+        const active = btn.dataset.tab === tab;
+        btn.className = 'nav-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors ' +
+          (active ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300' : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800');
+      });
+      document.querySelectorAll('.mobile-nav-btn').forEach(function (btn) {
+        const active = btn.dataset.tab === tab;
+        btn.className = 'mobile-nav-btn shrink-0 min-w-[58px] flex flex-col items-center gap-0.5 py-1 px-1.5 rounded-xl text-[10px] font-semibold transition-colors ' +
+          (active ? 'bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300' : 'text-slate-500 dark:text-slate-400');
+      });
+      renderAll();
+    }
+
+    function applyTheme(dark) {
+      document.documentElement.classList.toggle('dark', dark);
+      document.querySelectorAll('.theme-icon').forEach(function (el) { el.textContent = dark ? '☀️' : '🌙'; });
+      document.querySelectorAll('.theme-label').forEach(function (el) { el.textContent = dark ? '라이트 모드' : '다크 모드'; });
+      try { localStorage.setItem(LS_THEME, dark ? 'dark' : 'light'); } catch (e) {}
+    }
+
+    // ================== 7. 공통 렌더링 헬퍼 ==================
+    function populateWeekSelect(selectEl, selectedVal) {
+      if (!selectEl.options.length) {
+        WEEKS.forEach(function (w) {
+          const opt = document.createElement('option');
+          opt.value = w.week;
+          opt.textContent = w.label + ' · ' + w.phase.label;
+          selectEl.appendChild(opt);
+        });
+      }
+      selectEl.value = String(selectedVal);
+    }
+
+    function renderBars(containerId, items) {
+      const el = document.getElementById(containerId);
+      if (!el) return;
+      el.innerHTML = '';
+      items.forEach(function (item) {
+        const pct = item.total ? Math.round((item.done / item.total) * 100) : 0;
+        const div = document.createElement('div');
+        div.innerHTML =
+          '<div class="flex items-center justify-between text-xs font-semibold mb-1">' +
+          '<span>' + item.label + '</span>' +
+          '<span class="text-slate-500 dark:text-slate-400">' + pct + '% (' + item.done + '/' + item.total + ')</span>' +
+          '</div>' +
+          '<div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">' +
+          '<div class="h-full ' + item.colorClass + ' rounded-full transition-all duration-300" style="width:' + pct + '%"></div>' +
+          '</div>';
+        el.appendChild(div);
+      });
+    }
+
+    // ================== 8. 각 탭 렌더링 ==================
+    function renderServiceProgress() {
+      const today = getRefToday();
+      const start = new Date(2026, 9, 8);   // 2026-10-08
+      const end = new Date(2028, 6, 7);     // 2028-07-07
+      const totalDays = Math.round((end - start) / 86400000);
+      const elapsed = Math.min(totalDays, Math.max(0, Math.round((today - start) / 86400000)));
+      const remaining = Math.max(0, totalDays - elapsed);
+      const pct = Math.min(100, Math.max(0, (elapsed / totalDays) * 100));
+
+      const pfc = new Date(2026, 11, 1);    // 일병 2026-12-01
+      const cpl = new Date(2027, 5, 1);     // 상병 2027-06-01
+      const sgt = new Date(2027, 11, 1);    // 병장 2027-12-01
+      let rank = '이병';
+      if (today >= end) rank = '소집해제';
+      else if (today >= sgt) rank = '병장';
+      else if (today >= cpl) rank = '상병';
+      else if (today >= pfc) rank = '일병';
+
+      document.getElementById('svc-rank-badge').textContent = rank;
+      document.getElementById('svc-overall-pct').textContent = pct.toFixed(1) + '%';
+      document.getElementById('svc-days-info').textContent = '복무 ' + elapsed + '일 / 남은 ' + remaining + '일';
+      document.getElementById('svc-overall-bar').style.width = pct.toFixed(2) + '%';
+
+      const milestones = [
+        { name: '일병', date: '2026-12-01', s: start, e: pfc, color: 'bg-sky-500' },
+        { name: '상병', date: '2027-06-01', s: pfc, e: cpl, color: 'bg-indigo-600' },
+        { name: '병장', date: '2027-12-01', s: cpl, e: sgt, color: 'bg-violet-600' },
+        { name: '전역/소집해제', date: '2028-07-07', s: sgt, e: end, color: 'bg-emerald-500' },
+      ];
+      const box = document.getElementById('svc-milestones');
+      box.innerHTML = '';
+      milestones.forEach(function (m) {
+        const span = Math.max(1, m.e - m.s);
+        const mp = Math.min(100, Math.max(0, ((today - m.s) / span) * 100));
+        const card = document.createElement('div');
+        card.className = 'p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/70';
+        card.innerHTML =
+          '<div class="flex items-center justify-between text-xs font-bold mb-1">' +
+          '<span>' + m.name + '</span>' +
+          '<span class="text-slate-600 dark:text-slate-300">' + mp.toFixed(0) + '%</span>' +
+          '</div>' +
+          '<div class="w-full h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden mb-1.5">' +
+          '<div class="h-full ' + m.color + ' rounded-full" style="width:' + mp.toFixed(1) + '%"></div>' +
+          '</div>' +
+          '<div class="text-[10px] text-slate-500 dark:text-slate-400">' + m.date + '</div>';
+        box.appendChild(card);
+      });
+    }
+
+    function renderPlanner() {
+      const weekObj = getWeekObj(currentWeekNum);
+      populateWeekSelect(document.getElementById('weekSelector'), currentWeekNum);
+      document.getElementById('prevWeekBtn').disabled = currentWeekNum <= 1;
+      document.getElementById('nextWeekBtn').disabled = currentWeekNum >= WEEKS.length;
+
+      document.getElementById('plannerPhaseBadge').textContent = weekObj.phase.label;
+      document.getElementById('plannerTitle').textContent = weekObj.label + ' 플래너';
+      document.getElementById('plannerSubtitle').textContent = weekObj.phase.desc;
+      document.getElementById('overallProgressLabel').textContent = weekObj.week + '주차 진행률';
+
+      const weekTasks = getWeekTasks(currentWeekNum);
+      const total = weekTasks.length;
+      const done = weekTasks.filter(function (t) { return !!checks[t.id]; }).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      document.getElementById('overallProgressText').textContent = pct + '% (' + done + ' / ' + total + ')';
+      document.getElementById('overallProgressBar').style.width = pct + '%';
+
+      const bar = document.getElementById('dayFilterBar');
+      bar.innerHTML = '';
+      const makeChip = function (id, text, shift) {
+        const active = selectedDay === id;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold border transition-all ' +
+          (active ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm' : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-indigo-300');
+        btn.textContent = text;
+        if (shift) {
+          const badge = document.createElement('span');
+          badge.className = 'px-1.5 py-0.5 rounded-full text-[10px] font-bold ' + (active ? 'bg-white/20 text-white' : SHIFT_STYLE[shift]);
+          badge.textContent = shift;
+          btn.appendChild(badge);
+        }
+        btn.addEventListener('click', function () {
+          selectedDay = id;
+          renderPlanner();
+        });
+        return btn;
+      };
+      bar.appendChild(makeChip('all', '전체', null));
+      weekObj.days.forEach(function (d) { bar.appendChild(makeChip(d.id, d.label, d.shift)); });
+
+      const listEl = document.getElementById('plannerList');
+      listEl.innerHTML = '';
+      const daysToShow = selectedDay === 'all' ? weekObj.days : weekObj.days.filter(function (d) { return d.id === selectedDay; });
+
+      daysToShow.forEach(function (day) {
+        const dayTasks = weekTasks.filter(function (t) { return t.dayId === day.id; });
+        const dayDone = dayTasks.filter(function (t) { return !!checks[t.id]; }).length;
+        const dayTotal = dayTasks.length;
+        const dayPct = dayTotal ? Math.round((dayDone / dayTotal) * 100) : 0;
+        const visibleTasks = hideCompleted ? dayTasks.filter(function (t) { return !checks[t.id]; }) : dayTasks;
+
+        const card = document.createElement('div');
+        card.className = 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm';
+        card.innerHTML =
+          '<div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">' +
+            '<div class="flex items-center gap-2 flex-wrap">' +
+              '<h2 class="font-bold text-base">' + day.label + '</h2>' +
+              '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold ' + SHIFT_STYLE[day.shift] + '">' + day.shift + '</span>' +
+              (day.extra ? '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-300">' + day.extra + '</span>' : '') +
+            '</div>' +
+            '<div class="text-xs font-bold text-slate-500 dark:text-slate-400 shrink-0">' + dayDone + '/' + dayTotal + ' (' + dayPct + '%)</div>' +
+          '</div>' +
+          '<div class="w-full h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mt-2.5 mb-2">' +
+            '<div class="h-full bg-indigo-500 rounded-full transition-all duration-300" style="width:' + dayPct + '%"></div>' +
+          '</div>';
+
+        if (visibleTasks.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'text-xs text-slate-400 dark:text-slate-500 py-4 text-center';
+          empty.textContent = dayTasks.length > 0 ? '이 날짜의 모든 일정을 완료했습니다!' : '등록된 일정이 없습니다.';
+          card.appendChild(empty);
+        } else {
+          const ul = document.createElement('div');
+          ul.className = 'divide-y divide-slate-100 dark:divide-slate-800/80';
+          visibleTasks.forEach(function (task) {
+            const isChecked = !!checks[task.id];
+            const row = document.createElement('div');
+            row.className = 'flex items-start gap-3 py-3';
+
+            const label = document.createElement('label');
+            label.className = 'flex items-start gap-3 flex-1 min-w-0 cursor-pointer';
+
+            const input = document.createElement('input');
+            input.type = 'checkbox';
+            input.className = 'task-check sr-only';
+            input.checked = isChecked;
+            input.addEventListener('change', function () {
+              checks[task.id] = input.checked;
+              saveAll();
+              renderAll();
+            });
+
+            const box = document.createElement('span');
+            box.className = 'custom-checkbox mt-0.5 w-5 h-5 rounded-md border-2 border-slate-300 dark:border-slate-600 flex items-center justify-center shrink-0 transition-colors';
+            box.innerHTML = '<svg class="w-3.5 h-3.5 text-white opacity-0 scale-75 transition-all" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>';
+
+            const content = document.createElement('div');
+            content.className = 'flex-1 min-w-0';
+            content.innerHTML =
+              '<div class="flex items-center gap-1.5 flex-wrap mb-1">' +
+                '<span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">' + task.time + '</span>' +
+                '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold ' + (CAT_STYLE[task.category] || CAT_STYLE['ADsP']) + '">' + task.category + '</span>' +
+              '</div>' +
+              '<div class="text-sm font-medium leading-snug ' + (isChecked ? 'line-through text-slate-400 dark:text-slate-500' : 'text-slate-800 dark:text-slate-100') + '">' + task.title + '</div>' +
+              (task.subline ? '<div class="text-xs text-slate-500 dark:text-slate-400 mt-1">' + task.subline + '</div>' : '');
+
+            label.append(input, box, content);
+            row.appendChild(label);
+
+            if (task.custom) {
+              const delBtn = document.createElement('button');
+              delBtn.type = 'button';
+              delBtn.className = 'text-xs text-slate-400 hover:text-rose-600 px-2 py-1 rounded-lg hover:bg-rose-50 dark:hover:bg-rose-950/40 shrink-0';
+              delBtn.textContent = '삭제';
+              delBtn.addEventListener('click', function () {
+                customTasks = customTasks.filter(function (ct) { return ct.id !== task.id; });
+                delete checks[task.id];
+                saveAll();
+                renderAll();
+              });
+              row.appendChild(delBtn);
+            }
+            ul.appendChild(row);
+          });
+          card.appendChild(ul);
+        }
+        listEl.appendChild(card);
+      });
+    }
+
+    function renderRoadmap() {
+      const filterBar = document.getElementById('phaseFilterBar');
+      filterBar.innerHTML = '';
+      const makePhaseChip = function (id, label) {
+        const active = selectedPhase === id;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold border transition-all ' +
+          (active ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm' : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-indigo-300');
+        btn.textContent = label;
+        btn.addEventListener('click', function () { selectedPhase = id; renderRoadmap(); });
+        return btn;
+      };
+      filterBar.appendChild(makePhaseChip('all', '전체 Phase'));
+      ROADMAP_PHASES.forEach(function (p) { filterBar.appendChild(makePhaseChip(p.id, p.badge)); });
+
+      let allItems = 0, allDone = 0;
+      ROADMAP_PHASES.forEach(function (p) {
+        p.items.forEach(function (it) { allItems++; if (roadmapChecks[it.id]) allDone++; });
+      });
+      const ovPct = allItems ? Math.round((allDone / allItems) * 100) : 0;
+      document.getElementById('roadmapOverallText').textContent = ovPct + '% (' + allDone + ' / ' + allItems + ')';
+      document.getElementById('roadmapOverallBar').style.width = ovPct + '%';
+
+      const listEl = document.getElementById('roadmapList');
+      listEl.innerHTML = '';
+      const colorMap = {
+        indigo: { badge: 'bg-indigo-100 text-indigo-700 dark:bg-indigo-500/20 dark:text-indigo-300', bar: 'bg-indigo-600' },
+        sky: { badge: 'bg-sky-100 text-sky-700 dark:bg-sky-500/20 dark:text-sky-300', bar: 'bg-sky-500' },
+        emerald: { badge: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300', bar: 'bg-emerald-500' },
+        violet: { badge: 'bg-violet-100 text-violet-700 dark:bg-violet-500/20 dark:text-violet-300', bar: 'bg-violet-500' },
+      };
+
+      ROADMAP_PHASES.filter(function (p) { return selectedPhase === 'all' || p.id === selectedPhase; }).forEach(function (p) {
+        const total = p.items.length;
+        const done = p.items.filter(function (it) { return !!roadmapChecks[it.id]; }).length;
+        const pct = total ? Math.round((done / total) * 100) : 0;
+        const cm = colorMap[p.color] || colorMap.indigo;
+
+        const card = document.createElement('div');
+        card.className = 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm';
+        card.innerHTML =
+          '<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">' +
+            '<div>' +
+              '<div class="flex items-center gap-2 flex-wrap mb-1">' +
+                '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold ' + cm.badge + '">' + p.badge + '</span>' +
+                '<span class="text-xs font-semibold text-slate-500 dark:text-slate-400">' + p.period + '</span>' +
+              '</div>' +
+              '<h2 class="font-bold text-lg">' + p.title + '</h2>' +
+              '<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">' + p.desc + '</p>' +
+            '</div>' +
+            '<div class="text-sm font-extrabold text-slate-700 dark:text-slate-200 shrink-0">' + pct + '% (' + done + '/' + total + ')</div>' +
+          '</div>' +
+          '<div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mt-3 mb-3">' +
+            '<div class="h-full ' + cm.bar + ' rounded-full transition-all duration-300" style="width:' + pct + '%"></div>' +
+          '</div>';
+
+        const ul = document.createElement('div');
+        ul.className = 'divide-y divide-slate-100 dark:divide-slate-800/80';
+        p.items.forEach(function (it) {
+          const isDone = !!roadmapChecks[it.id];
+          const label = document.createElement('label');
+          label.className = 'flex items-start gap-3 py-3 cursor-pointer';
+          const input = document.createElement('input');
+          input.type = 'checkbox';
+          input.className = 'task-check sr-only';
+          input.checked = isDone;
+          input.addEventListener('change', function () {
+            roadmapChecks[it.id] = input.checked;
+            saveAll();
+            renderAll();
+          });
+          const box = document.createElement('span');
+          box.className = 'custom-checkbox mt-0.5 w-5 h-5 rounded-md border-2 border-slate-300 dark:border-slate-600 flex items-center justify-center shrink-0 transition-colors';
+          box.innerHTML = '<svg class="w-3.5 h-3.5 text-white opacity-0 scale-75 transition-all" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>';
+          const content = document.createElement('div');
+          content.className = 'flex-1 min-w-0';
+          content.innerHTML =
+            '<div class="text-sm font-medium ' + (isDone ? 'line-through text-slate-400 dark:text-slate-500' : '') + '">' + it.title + '</div>' +
+            '<div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">' + it.sub + '</div>';
+          label.append(input, box, content);
+          ul.appendChild(label);
+        });
+        card.appendChild(ul);
+        listEl.appendChild(card);
+      });
+    }
+
+    function renderCerts() {
+      const grid = document.getElementById('certs-grid');
+      grid.innerHTML = '';
+      CERTS_DATA.forEach(function (item) {
+        const st = certsState[item.id] || { pct: 0, done: false };
+        const card = document.createElement('div');
+        card.className = 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm space-y-3.5';
+
+        const header = document.createElement('div');
+        header.className = 'flex items-start justify-between gap-2';
+        header.innerHTML =
+          '<div>' +
+            '<div class="font-bold text-base ' + (st.done ? 'line-through text-slate-400' : '') + '">' + item.name + '</div>' +
+            '<div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">' + item.target + '</div>' +
+          '</div>';
+        const cbLabel = document.createElement('label');
+        cbLabel.className = 'inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer shrink-0';
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.className = 'w-4 h-4 rounded accent-indigo-600';
+        cb.checked = !!st.done;
+        cb.addEventListener('change', function () {
+          certsState[item.id] = { pct: cb.checked ? 100 : (st.pct === 100 ? 0 : st.pct), done: cb.checked };
+          saveAll();
+          renderCerts();
+        });
+        cbLabel.append(cb, document.createTextNode('취득 완료'));
+        header.appendChild(cbLabel);
+        card.appendChild(header);
+
+        const badges = document.createElement('div');
+        badges.className = 'flex flex-wrap gap-1.5';
+        item.resources.forEach(function (r) {
+          const sp = document.createElement('span');
+          sp.className = 'px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+          sp.textContent = r;
+          badges.appendChild(sp);
+        });
+        card.appendChild(badges);
+
+        const row = document.createElement('div');
+        row.className = 'flex items-center justify-between text-xs font-semibold';
+        const pctLabel = document.createElement('span');
+        pctLabel.className = 'text-indigo-600 dark:text-indigo-400';
+        pctLabel.textContent = st.pct + '%';
+        row.innerHTML = '<span class="text-slate-500 dark:text-slate-400">학습 진도율</span>';
+        row.appendChild(pctLabel);
+
+        const slider = document.createElement('input');
+        slider.type = 'range';
+        slider.min = 0;
+        slider.max = 100;
+        slider.value = st.pct;
+        slider.className = 'w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-lg appearance-none cursor-pointer';
+        slider.addEventListener('input', function () {
+          const val = Number(slider.value);
+          pctLabel.textContent = val + '%';
+          certsState[item.id] = { pct: val, done: val === 100 };
+          saveAll();
+        });
+        card.append(row, slider);
+        grid.appendChild(card);
+      });
+    }
+
+    function renderMajorGroup(containerId, list) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = '';
+      list.forEach(function (sub) {
+        const total = sub.chapters.length;
+        const done = sub.chapters.filter(function (_, idx) { return !!majorsChecks[sub.id + '_' + idx]; }).length;
+        const pct = total ? Math.round((done / total) * 100) : 0;
+
+        const details = document.createElement('details');
+        details.className = 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm overflow-hidden';
+        details.open = sub.id === 'm_struct' || sub.id === 'm_em';
+
+        const summary = document.createElement('summary');
+        summary.className = 'p-4 sm:p-5 cursor-pointer list-none flex flex-col gap-2 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors';
+        summary.innerHTML =
+          '<div class="flex items-center justify-between gap-2">' +
+            '<div>' +
+              '<div class="font-bold text-base">' + sub.name + '</div>' +
+              '<div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">' + sub.period + '</div>' +
+            '</div>' +
+            '<span class="text-xs font-bold text-indigo-600 dark:text-indigo-400 shrink-0">' + pct + '% (' + done + '/' + total + ')</span>' +
+          '</div>' +
+          '<div class="w-full h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">' +
+            '<div class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width:' + pct + '%"></div>' +
+          '</div>';
+        details.appendChild(summary);
+
+        const body = document.createElement('div');
+        body.className = 'px-4 sm:px-5 pb-4 divide-y divide-slate-100 dark:divide-slate-800/80 border-t border-slate-100 dark:border-slate-800';
+        sub.chapters.forEach(function (ch, idx) {
+          const key = sub.id + '_' + idx;
+          const isDone = !!majorsChecks[key];
+          const label = document.createElement('label');
+          label.className = 'flex items-center gap-3 py-2.5 cursor-pointer';
+          const input = document.createElement('input');
+          input.type = 'checkbox';
+          input.className = 'w-4 h-4 rounded accent-indigo-600 shrink-0';
+          input.checked = isDone;
+          input.addEventListener('change', function () {
+            majorsChecks[key] = input.checked;
+            saveAll();
+            renderMajors();
+          });
+          const text = document.createElement('span');
+          text.className = 'text-sm ' + (isDone ? 'line-through text-slate-400 dark:text-slate-500' : 'text-slate-700 dark:text-slate-200');
+          text.textContent = ch;
+          label.append(input, text);
+          body.appendChild(label);
+        });
+        details.appendChild(body);
+        container.appendChild(details);
+      });
+    }
+
+    function renderMajors() {
+      renderMajorGroup('majors-core-list', MAJORS_DATA.filter(function (m) { return m.group === 'core'; }));
+      renderMajorGroup('majors-retake-list', MAJORS_DATA.filter(function (m) { return m.group === 'retake'; }));
+    }
+
+    function openPaperModal(paper) {
+      document.getElementById('paperModalTitle').textContent = paper ? '논문 기록 수정' : '논문 기록 추가';
+      document.getElementById('paperIdInput').value = paper ? paper.id : '';
+      document.getElementById('paperDateInput').value = paper ? paper.date : '2027-01-03';
+      document.getElementById('paperFieldInput').value = paper ? paper.field : '구조·금속';
+      document.getElementById('paperTitleInput').value = paper ? paper.title : '';
+      document.getElementById('paperSummaryInput').value = paper ? paper.summary : '';
+      document.getElementById('paperDoneInput').checked = paper ? !!paper.done : false;
+      document.getElementById('paperModal').classList.remove('hidden');
+    }
+
+    function renderPapers() {
+      const fields = ['전체', '구조·금속', '정보·전자', '에너지·환경', '바이오·나노', '공정·계산'];
+      const bar = document.getElementById('paperFilterBar');
+      bar.innerHTML = '';
+      fields.forEach(function (f) {
+        const active = selectedPaperField === f;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold border transition-all ' +
+          (active ? 'bg-violet-600 text-white border-violet-600 shadow-sm' : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-violet-300');
+        btn.textContent = f;
+        btn.addEventListener('click', function () { selectedPaperField = f; renderPapers(); });
+        bar.appendChild(btn);
+      });
+
+      const doneCount = papers.filter(function (p) { return !!p.done; }).length;
+      const pct = papers.length ? Math.round((doneCount / papers.length) * 100) : 0;
+      document.getElementById('paper-progress-bar').style.width = pct + '%';
+      document.getElementById('paper-progress-text').textContent = doneCount + '/' + papers.length + ' (' + pct + '%)';
+
+      const list = document.getElementById('paperList');
+      list.innerHTML = '';
+      const filtered = selectedPaperField === '전체' ? papers : papers.filter(function (p) { return p.field === selectedPaperField; });
+      filtered.forEach(function (p) {
+        const card = document.createElement('div');
+        card.className = 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col gap-3';
+        const top = document.createElement('div');
+        top.className = 'flex items-start justify-between gap-2';
+        top.innerHTML =
+          '<div class="flex items-center gap-2 flex-wrap">' +
+            '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold ' + (FIELD_STYLE[p.field] || FIELD_STYLE['구조·금속']) + '">' + p.field + '</span>' +
+            '<span class="text-xs text-slate-500 dark:text-slate-400">' + p.date + '</span>' +
+          '</div>';
+        const cbLabel = document.createElement('label');
+        cbLabel.className = 'inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer shrink-0';
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.className = 'w-4 h-4 rounded accent-violet-600';
+        cb.checked = !!p.done;
+        cb.addEventListener('change', function () {
+          p.done = cb.checked;
+          saveAll();
+          renderPapers();
+        });
+        cbLabel.append(cb, document.createTextNode('완료'));
+        top.appendChild(cbLabel);
+
+        const body = document.createElement('div');
+        body.innerHTML =
+          '<h3 class="font-bold text-sm ' + (p.done ? 'line-through text-slate-400' : '') + '">' + p.title + '</h3>' +
+          '<p class="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">' + (p.summary || '요약 메모가 없습니다.') + '</p>';
+
+        const actions = document.createElement('div');
+        actions.className = 'flex justify-end gap-2 pt-2 border-t border-slate-100 dark:border-slate-800';
+        const editBtn = document.createElement('button');
+        editBtn.type = 'button';
+        editBtn.className = 'px-2.5 py-1 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800';
+        editBtn.textContent = '수정';
+        editBtn.addEventListener('click', function () { openPaperModal(p); });
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'px-2.5 py-1 rounded-lg text-xs font-semibold text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40';
+        delBtn.textContent = '삭제';
+        delBtn.addEventListener('click', function () {
+          papers = papers.filter(function (x) { return x.id !== p.id; });
+          saveAll();
+          renderPapers();
+        });
+        actions.append(editBtn, delBtn);
+
+        card.append(top, body, actions);
+        list.appendChild(card);
+      });
+    }
+
+    function renderDashboardAndStats() {
+      document.getElementById('dday-adsp').textContent = calcDday('2027-02-27');
+      document.getElementById('dday-sqld').textContent = calcDday('2027-03-13');
+      document.getElementById('dday-discharge').textContent = calcDday('2028-07-07');
+
+      const refToday = getRefToday();
+      document.getElementById('dash-today-date').textContent = toDateStr(refToday) + ' (' + KOR_DOW[refToday.getDay()] + ')';
+      renderServiceProgress();
+
+      const curTasks = getWeekTasks(currentWeekNum);
+      const curDone = curTasks.filter(function (t) { return !!checks[t.id]; }).length;
+      const curPct = curTasks.length ? Math.round((curDone / curTasks.length) * 100) : 0;
+      document.getElementById('dash-cur-week-label').textContent = '현재 선택 주차 (' + currentWeekNum + '주차) 진행률';
+      document.getElementById('dash-cur-week-pct').textContent = curPct + '% (' + curDone + '/' + curTasks.length + ')';
+      document.getElementById('dash-cur-week-bar').style.width = curPct + '%';
+      document.getElementById('dash-cat-title').textContent = currentWeekNum + '주차 카테고리별 달성률';
+      document.getElementById('dash-cat-summary').textContent = curPct + '%';
+
+      const curCats = [];
+      curTasks.forEach(function (t) { if (curCats.indexOf(t.category) === -1) curCats.push(t.category); });
+      renderBars('dash-category-bars', curCats.map(function (cat) {
+        const list = curTasks.filter(function (t) { return t.category === cat; });
+        return { label: cat, done: list.filter(function (t) { return !!checks[t.id]; }).length, total: list.length, colorClass: CAT_BAR_COLOR[cat] || 'bg-indigo-600' };
+      }));
+
+      let rmTotal = 0, rmDone = 0;
+      const phaseColor = { indigo: 'bg-indigo-600', sky: 'bg-sky-500', emerald: 'bg-emerald-500', violet: 'bg-violet-500' };
+      const phaseStats = ROADMAP_PHASES.map(function (p) {
+        const total = p.items.length;
+        const done = p.items.filter(function (it) { return !!roadmapChecks[it.id]; }).length;
+        rmTotal += total;
+        rmDone += done;
+        return { label: p.badge + ': ' + p.title, done: done, total: total, colorClass: phaseColor[p.color] || 'bg-indigo-600' };
+      });
+      const rmPct = rmTotal ? Math.round((rmDone / rmTotal) * 100) : 0;
+      document.getElementById('dash-roadmap-pct').textContent = rmPct + '% (' + rmDone + '/' + rmTotal + ')';
+      document.getElementById('dash-roadmap-bar').style.width = rmPct + '%';
+      document.getElementById('dash-phase-summary').textContent = rmPct + '%';
+      document.getElementById('statsRoadmapSummary').textContent = rmPct + '% (' + rmDone + '/' + rmTotal + ')';
+      renderBars('dash-phase-bars', phaseStats);
+      renderBars('stats-roadmap-bars', phaseStats);
+
+      // 통계 탭: statsWeekNum
+      const sWeekObj = getWeekObj(statsWeekNum);
+      populateWeekSelect(document.getElementById('statsWeekSelector'), statsWeekNum);
+      document.getElementById('statsPrevWeekBtn').disabled = statsWeekNum <= 1;
+      document.getElementById('statsNextWeekBtn').disabled = statsWeekNum >= WEEKS.length;
+
+      const sTasks = getWeekTasks(statsWeekNum);
+      const sDone = sTasks.filter(function (t) { return !!checks[t.id]; }).length;
+      const sPct = sTasks.length ? Math.round((sDone / sTasks.length) * 100) : 0;
+      document.getElementById('statsWeekSummaryLabel').textContent = sWeekObj.label + ' 전체 달성률';
+      document.getElementById('statsWeekSummaryText').textContent = sPct + '% (' + sDone + ' / ' + sTasks.length + ')';
+      document.getElementById('statsWeekSummaryBar').style.width = sPct + '%';
+      document.getElementById('statsDayTitle').textContent = statsWeekNum + '주차 일별 완료율';
+      document.getElementById('statsCatTitle').textContent = statsWeekNum + '주차 카테고리별 완료율';
+
+      renderBars('stats-day-bars', sWeekObj.days.map(function (d) {
+        const list = sTasks.filter(function (t) { return t.dayId === d.id; });
+        return { label: d.label + ' (' + d.shift + ')', done: list.filter(function (t) { return !!checks[t.id]; }).length, total: list.length, colorClass: 'bg-indigo-600' };
+      }));
+      const sCats = [];
+      sTasks.forEach(function (t) { if (sCats.indexOf(t.category) === -1) sCats.push(t.category); });
+      renderBars('stats-category-bars', sCats.map(function (cat) {
+        const list = sTasks.filter(function (t) { return t.category === cat; });
+        return { label: cat, done: list.filter(function (t) { return !!checks[t.id]; }).length, total: list.length, colorClass: CAT_BAR_COLOR[cat] || 'bg-indigo-600' };
+      }));
+    }
+
+    function renderAll() {
+      renderPlanner();
+      renderRoadmap();
+      renderCerts();
+      renderMajors();
+      renderPapers();
+      renderDashboardAndStats();
+    }
+
+    // ================== 9. 초기화 & 이벤트 바인딩 ==================
+    window.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.nav-btn, .mobile-nav-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () { switchTab(btn.dataset.tab); });
+      });
+
+      const savedTheme = localStorage.getItem(LS_THEME);
+      applyTheme(savedTheme === 'dark');
+      const toggleTheme = function () { applyTheme(!document.documentElement.classList.contains('dark')); };
+      document.getElementById('themeToggleDesktop').addEventListener('click', toggleTheme);
+      document.getElementById('themeToggleMobile').addEventListener('click', toggleTheme);
+
+      const setPlannerWeek = function (w) {
+        currentWeekNum = Math.min(Math.max(1, Number(w)), WEEKS.length);
+        selectedDay = 'all';
+        renderAll();
+      };
+      document.getElementById('weekSelector').addEventListener('change', function (e) { setPlannerWeek(e.target.value); });
+      document.getElementById('prevWeekBtn').addEventListener('click', function () { setPlannerWeek(currentWeekNum - 1); });
+      document.getElementById('nextWeekBtn').addEventListener('click', function () { setPlannerWeek(currentWeekNum + 1); });
+      document.getElementById('goThisWeekBtn').addEventListener('click', function () { setPlannerWeek(1); });
+
+      const setStatsWeek = function (w) {
+        statsWeekNum = Math.min(Math.max(1, Number(w)), WEEKS.length);
+        renderDashboardAndStats();
+      };
+      document.getElementById('statsWeekSelector').addEventListener('change', function (e) { setStatsWeek(e.target.value); });
+      document.getElementById('statsPrevWeekBtn').addEventListener('click', function () { setStatsWeek(statsWeekNum - 1); });
+      document.getElementById('statsNextWeekBtn').addEventListener('click', function () { setStatsWeek(statsWeekNum + 1); });
+
+      const hideBtn = document.getElementById('toggleHideCompleted');
+      hideBtn.addEventListener('click', function () {
+        hideCompleted = !hideCompleted;
+        hideBtn.textContent = hideCompleted ? '모두 보기' : '완료 항목 숨기기';
+        renderPlanner();
+      });
+
+      // 일정 추가 모달
+      const addModal = document.getElementById('addModal');
+      const daySelect = document.getElementById('taskDayInput');
+      const closeAdd = function () { addModal.classList.add('hidden'); };
+      document.getElementById('openAddModalBtn').addEventListener('click', function () {
+        daySelect.innerHTML = '';
+        getWeekObj(currentWeekNum).days.forEach(function (d) {
+          const opt = document.createElement('option');
+          opt.value = d.id;
+          opt.textContent = d.label + ' ' + d.shift;
+          daySelect.appendChild(opt);
+        });
+        if (selectedDay !== 'all') daySelect.value = selectedDay;
+        addModal.classList.remove('hidden');
+      });
+      document.getElementById('closeAddModalBtn').addEventListener('click', closeAdd);
+      document.getElementById('cancelAddModalBtn').addEventListener('click', closeAdd);
+      document.getElementById('addTaskForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        customTasks.push({
+          id: 'custom_' + Date.now(),
+          week: currentWeekNum,
+          dayId: daySelect.value,
+          time: document.getElementById('taskTimeInput').value.trim(),
+          category: document.getElementById('taskCategoryInput').value,
+          title: document.getElementById('taskTitleInput').value.trim(),
+          subline: document.getElementById('taskSublineInput').value.trim(),
+          custom: true,
+        });
+        saveAll();
+        e.target.reset();
+        closeAdd();
+        renderAll();
+      });
+
+      // 주차 초기화 모달
+      const resetModal = document.getElementById('resetModal');
+      document.getElementById('resetProgressBtn').addEventListener('click', function () {
+        document.getElementById('resetModalTitle').textContent = currentWeekNum + '주차 진행률을 초기화할까요?';
+        resetModal.classList.remove('hidden');
+      });
+      document.getElementById('cancelResetBtn').addEventListener('click', function () { resetModal.classList.add('hidden'); });
+      document.getElementById('confirmResetBtn').addEventListener('click', function () {
+        getWeekTasks(currentWeekNum).forEach(function (t) { delete checks[t.id]; });
+        saveAll();
+        resetModal.classList.add('hidden');
+        renderAll();
+      });
+
+      // 논문 모달
+      const paperModal = document.getElementById('paperModal');
+      const closePaper = function () { paperModal.classList.add('hidden'); };
+      document.getElementById('openAddPaperBtn').addEventListener('click', function () { openPaperModal(null); });
+      document.getElementById('closePaperModalBtn').addEventListener('click', closePaper);
+      document.getElementById('cancelPaperModalBtn').addEventListener('click', closePaper);
+      document.getElementById('paperForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const id = document.getElementById('paperIdInput').value;
+        const payload = {
+          id: id || ('pp_' + Date.now()),
+          date: document.getElementById('paperDateInput').value,
+          field: document.getElementById('paperFieldInput').value,
+          title: document.getElementById('paperTitleInput').value.trim(),
+          summary: document.getElementById('paperSummaryInput').value.trim(),
+          done: document.getElementById('paperDoneInput').checked,
+        };
+        if (id) {
+          papers = papers.map(function (p) { return p.id === id ? payload : p; });
+        } else {
+          papers.unshift(payload);
+        }
+        saveAll();
+        closePaper();
+        renderPapers();
+      });
+
+      switchTab('planner');
+    });
+  </script>
+</body>
+</html>
