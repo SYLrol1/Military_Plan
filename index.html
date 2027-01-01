@@ -737,18 +737,22 @@
       }
     }
 
-  async function doLogin() {
-      const errEl = document.getElementById("gate-error");
-      errEl?.classList.add("hidden");
-      try {
-        await signInWithPopup(auth, provider);
-      } catch (e) {
-        const code = e?.code || "unknown";
-        setBadge("error", "로그인 오류");
-        showGateError(`팝업 로그인 실패 (${code}) — 브라우저 팝업 허용 및 도메인 확인 필요`);
-      }
+ async function doLogin() {
+  const errEl = document.getElementById("gate-error");
+  errEl?.classList.add("hidden");
+  try {
+    await signInWithPopup(auth, provider);
+  } catch (e) {
+    const code = e?.code || "unknown";
+    if (code === "auth/popup-blocked" || code === "auth/cancelled-popup-request") {
+      setBadge("saving", "리다이렉트 중...");
+      await signInWithRedirect(auth, provider);
+      return;
     }
-
+    setBadge("error", "로그인 오류");
+    showGateError(`로그인 실패 (${code})`);
+  }
+}
     getRedirectResult(auth).catch((e) => {
       if (e?.code) showGateError(`리다이렉트 로그인 오류 (${e.code})`);
     });
